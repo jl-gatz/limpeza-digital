@@ -1,0 +1,19 @@
+title: "Por que limpar?"
+principle: "O lixo digital também ocupa espaço no mundo físico."
+description: |
+  A internet parece invisível, mas não é etérea. Cada e-mail guardado,
+  cada arquivo duplicado, cada foto esquecida vive em servidores físicos
+  que consomem energia continuamente.
+
+  A limpeza digital começa com consciência: entender que nossos hábitos
+  online têm impacto ambiental, econômico e mental.
+
+  Reduzir dados desnecessários significa menos armazenamento,
+  menos processamento e menos consumo energético.
+challenge:
+  - "Liste 5 serviços digitais que você usa raramente."
+  - "Verifique quanto espaço está ocupado no seu dispositivo principal."
+  - "Identifique pelo menos um local onde há acúmulo digital."
+reflection: |
+  O que você guarda por hábito e não por necessidade?
+metrics_hint: "Registre o espaço inicial ocupado antes da limpeza."

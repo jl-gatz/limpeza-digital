@@ -1,0 +1,17 @@
+title: "Arquivos e armazenamento"
+principle: "Guardar não é o mesmo que organizar."
+description: |
+  Arquivos duplicados, downloads antigos e documentos obsoletos
+  ocupam espaço e tornam o acesso ao que importa mais difícil.
+
+  Grande parte dos dados armazenados nunca é reutilizada.
+  Essa informação inativa ainda consome energia.
+
+  Limpar é tornar o digital mais leve e mais funcional.
+challenge:
+  - "Exclua arquivos duplicados."
+  - "Revise a pasta Downloads."
+  - "Apague documentos que não têm mais utilidade."
+reflection: |
+  O que você mantém por medo de precisar no futuro?
+metrics_hint: "Quantos MB ou GB você liberou hoje?"

@@ -1,0 +1,17 @@
+title: "Segurança e privacidade"
+principle: "Menos dados armazenados, menos riscos."
+description: |
+  Dados desnecessários armazenados em múltiplos serviços
+  aumentam exposição a vazamentos e incidentes.
+
+  Limpeza digital também é proteção digital.
+
+  Reduzir a quantidade de dados guardados
+  simplifica sua vida e diminui vulnerabilidades.
+challenge:
+  - "Remova dados pessoais salvos que não são mais necessários."
+  - "Ative autenticação em dois fatores em contas importantes."
+  - "Revise permissões de acesso concedidas a aplicativos."
+reflection: |
+  Você sabe onde seus dados pessoais estão armazenados?
+metrics_hint: "Quantas contas você revisou hoje?"
